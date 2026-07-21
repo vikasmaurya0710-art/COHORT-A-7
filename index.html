@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Task Manager</h1>
+        <button class="createTask">Create Task</button>
+      </header>
+      <div class="card-box">
+        <!-- <div class="userTaskCard">
+          <div class="image">
+            <img src="./DSAlogo.png" alt="image" />
+          </div>
+          <h3>Task-info</h3>
+          <div class="buttons">
+            <button class="edit">Edit</button>
+            <button class="complete">Complete</button>
+            <button class="del">Delete</button>
+          </div>
+        </div> -->
+        <div class="done">
+          <div>Congrats <br>Task is Completed</div>
+        </div>
+      </div>
+    </main>
+    <div class="overlay">
+      <form>
+        <div class="close">
+          <h6>Task Form :-</h6>
+          <h5 class="closebtn">X</h5>
+        </div>
+        <div class="input-text">
+          <label>Select Your Subject</label>
+          <select name="name" id="select">
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>Javascript</option>
+            <option>DOM</option>
+            <option>React</option>
+            <option>DSA</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <input type="text" placeholder="Write info of task" />
+        <button class="addTask">Add Task</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

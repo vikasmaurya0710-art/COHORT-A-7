@@ -1,0 +1,209 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(249, 249, 241);
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+}
+header{
+    height: 10%;
+    width: 100%;
+    background-color: rgb(80, 159, 80);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    padding: 10px 25px;
+}
+h1{
+    color: whitesmoke;
+}
+.createTask{
+    border: none;
+    background-color: rgb(54, 54, 243);
+    border-radius: 10px;
+    color: white;
+    padding: 5px 15px;
+    font-size: 25px;
+    cursor: pointer;
+
+}
+.card-box{
+    width: 100%;
+    margin-top: 2%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.userTaskCard{
+    height: 430px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+    padding: 5px;
+    background-color:white;
+    border: 2px solid black;
+    box-shadow: 2px 2px 3px black;
+    position: relative;
+}
+.done{
+   position: absolute;
+   top: 35%;
+   left: 0%;
+   height: 70px;
+   width: 340px;
+   background-color:brown;
+   border-radius: 10px;
+   padding: 0px 20px;
+   font-size: 30px;
+   display: none;
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   transform: rotate(-30deg);
+   color: white;
+}
+
+.image{
+    height: 67%;
+    width: 100%;
+}
+img{
+    height: 100%;
+    width: 100%;
+    border-radius:10px ;
+    background-color: rgb(228, 222, 222);
+}
+h3{
+    font-size: 23px;
+    margin-top: -20px;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+.edit , .del , .complete{
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: purple;
+    color: white;
+    font-size: 20px;
+    border: none;
+}
+.edit{
+    padding: 5px 20px;
+    cursor: pointer;
+
+}
+.edit:hover{
+    background-color: skyblue;
+    font-weight: 700;
+   
+}
+.del{
+    background-color: rgb(217, 0, 0);
+    cursor: pointer;
+}
+.del:hover{
+    background-color: rgb(125, 0, 0);
+    font-weight: 700;
+}
+.complete:hover{
+    background-color: rgb(2, 47, 2);
+    font-weight: 700;
+
+}
+.complete{
+    background-color: green;
+    cursor: pointer;
+
+}
+.overlay{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.491);
+    display: none;
+    justify-content: center;
+    align-items: center;
+   
+}
+form{
+    height: 40%;
+    width: 40%;
+     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
+.close{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    font-size: 30px;
+}
+h6{
+    font-size: 30px;
+}
+h5:hover{
+    font-size: 40px;
+    cursor: pointer;
+}
+.input-text{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+label{
+    font-size: 30px;
+}
+select{
+   font-size: 25px;
+   border-radius: 50px;
+   width: 50%;
+   padding: 0px 10px;
+
+}
+input{
+    padding: 10px 20px;
+    font-size: 25px;
+    border-radius: 10px;
+    border-radius: 80px;
+}
+.addTask{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: blue;
+    color: white;
+    font-size: 25px;
+}
+.addTask:hover{
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.createTask:hover{
+    background-color:rgb(3, 3, 200) ;
+    font-weight: 700;
+}
+ 
