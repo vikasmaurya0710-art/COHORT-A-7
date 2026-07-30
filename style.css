@@ -26,7 +26,16 @@ header{
     padding: 10px 25px;
 }
 h1{
-    color: whitesmoke;
+    color: white;
+}
+h2{
+    color: yellow;
+    text-decoration: underline;
+}
+h4{
+   font-size: 25px;
+   color:rgb(24, 19, 19);
+   text-decoration: underline;
 }
 .createTask{
     border: none;
@@ -36,6 +45,24 @@ h1{
     padding: 5px 15px;
     font-size: 25px;
     cursor: pointer;
+
+}
+.theme{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+.clearTask{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: rgb(36, 36, 200);
+    color: white;
+}
+.clearTask:hover{
+    text-decoration: underline;
 
 }
 .card-box{
@@ -63,17 +90,17 @@ h1{
    top: 35%;
    left: 0%;
    height: 70px;
-   width: 340px;
-   background-color:brown;
+   width: 300px;
+   background-color:black;
    border-radius: 10px;
-   padding: 0px 20px;
+   padding: 0px 10px;
    font-size: 30px;
    display: none;
    text-align: center;
    align-items: center;
    justify-content: center;
    transform: rotate(-30deg);
-   color: white;
+   color: red;
 }
 
 .image{
@@ -176,7 +203,7 @@ h5:hover{
 label{
     font-size: 30px;
 }
-select{
+#select{
    font-size: 25px;
    border-radius: 50px;
    width: 50%;
@@ -205,5 +232,11 @@ input{
 .createTask:hover{
     background-color:rgb(3, 3, 200) ;
     font-weight: 700;
+}
+.completed{
+    background: green;
+    color: white;
+    cursor: not-allowed;
+    opacity: 0.3;
 }
  
